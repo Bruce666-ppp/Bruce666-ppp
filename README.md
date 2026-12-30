@@ -7,16 +7,14 @@ I design and build intelligent products, from physical prototypes to AI-powered 
 ## Education
 
 **The University of Hong Kong (HKU)**  
-![Innovative Design and Technology](assets/degree-hku.svg)
+MSc(Eng) · **Innovative Design and Technology** — current
 
-MSc(Eng) — current  
-<sub><b>Focus:</b> AI-enabled product development, human–computer interaction, intelligent systems and hardware–software integration.</sub>
+**Focus:** AI-enabled product development, human–computer interaction, intelligent systems and hardware–software integration.
 
 **Southern University of Science and Technology (SUSTech)**  
-![Industrial Design](assets/degree-sustech.svg)
+Bachelor's degree · **Industrial Design**
 
-Bachelor's degree  
-<sub><b>Focus:</b> User-centred product development, physical computing, interaction design and functional prototyping.</sub>
+**Focus:** User-centred product development, physical computing, interaction design and functional prototyping.
 
 ## Featured Projects
 
@@ -78,7 +76,7 @@ Individual final-year project: a working Arduino desktop break reminder with eig
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/cover-quadrotor-motion-planning.svg" alt="Quadrotor interactive flight replay screenshot" width="640">
+<img src="assets/cover-quadrotor-motion-planning.svg" alt="Quadrotor 3D flight trajectory and checkpoint replay" width="640">
 
 **Quadrotor Motion Planning**  
 *Control and trajectory simulation*
@@ -90,7 +88,7 @@ MATLAB and Simulink exploration of motion planning, control and interactive 3D f
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/cover-cargo-commander.svg" alt="Cargo Commander flight comparison screenshot" width="640">
+<img src="assets/cover-cargo-commander.svg" alt="Cargo Commander campaign island map" width="640">
 
 **Cargo Commander**  
 *Interactive learning simulation*
