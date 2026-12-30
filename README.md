@@ -7,12 +7,14 @@ I design and build intelligent products, from physical prototypes to AI-powered 
 ## Education
 
 **The University of Hong Kong (HKU)**  
-MSc(Eng), Innovative Design and Technology — current  
-Personal focus: AI-enabled product development, human–computer interaction, intelligent systems and hardware–software integration.
+MSc(Eng) · **Innovative Design and Technology** — current
+
+**Focus:** AI-enabled product development, human–computer interaction, intelligent systems and hardware–software integration.
 
 **Southern University of Science and Technology (SUSTech)**  
-Bachelor's degree, Industrial Design  
-Personal focus: user-centred product development, physical computing, interaction design and functional prototyping.
+Bachelor's degree · **Industrial Design**
+
+**Focus:** user-centred product development, physical computing, interaction design and functional prototyping.
 
 ## Featured Projects
 
