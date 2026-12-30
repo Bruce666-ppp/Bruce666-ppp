@@ -7,24 +7,26 @@ I design and build intelligent products, from physical prototypes to AI-powered 
 ## Education
 
 **The University of Hong Kong (HKU)**  
-MSc(Eng) · **Innovative Design and Technology** — current
+![Innovative Design and Technology](assets/degree-hku.svg)
 
-**Focus:** AI-enabled product development, human–computer interaction, intelligent systems and hardware–software integration.
+MSc(Eng) — current  
+<sub><b>Focus:</b> AI-enabled product development, human–computer interaction, intelligent systems and hardware–software integration.</sub>
 
 **Southern University of Science and Technology (SUSTech)**  
-Bachelor's degree · **Industrial Design**
+![Industrial Design](assets/degree-sustech.svg)
 
-**Focus:** user-centred product development, physical computing, interaction design and functional prototyping.
+Bachelor's degree  
+<sub><b>Focus:</b> User-centred product development, physical computing, interaction design and functional prototyping.</sub>
 
 ## Featured Projects
 
-Six selected projects spanning physical products, AI, software delivery and engineering simulation. Images are sourced from the original project repositories.
+Six selected projects spanning physical products, AI, software delivery and engineering simulation. Covers use original project assets in a consistent 16:9 frame.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Bruce666-ppp/KneeUp/main/assets/hw/render_wearing.jpg" alt="KneeUp product wearing render" width="100%">
+<img src="assets/cover-kneeup.svg" alt="KneeUp product wearing render" width="640">
 
 **KneeUp**  
 *Wearable rehabilitation system*
@@ -36,12 +38,12 @@ Project lead during refinement; bench-tested EMG sensing and pneumatic actuation
 </td>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Bruce666-ppp/PICO-Pet-AI/main/static/pets.png" alt="PICO original companion artwork" width="100%">
+<img src="assets/cover-pico-pet-ai.svg" alt="PICO original companion artwork" width="640">
 
 **PICO**  
 *Explainable AI expert system*
 
-Helped design recommendations and explanations. 156 survey responses; 6,000 synthetic profiles for a separate modelling experiment. Cover: original companion artwork.
+Helped design recommendations and explanations. 156 survey responses; 6,000 synthetic profiles for a separate modelling experiment. 
 
 [Repository](https://github.com/Bruce666-ppp/PICO-Pet-AI) · [Demo](https://bruce666-ppp.github.io/PICO-Pet-AI/)
 
@@ -50,7 +52,7 @@ Helped design recommendations and explanations. 156 survey responses; 6,000 synt
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Bruce666-ppp/QingToDo/main/site/assets/screens/full-dark.png" alt="QingToDo application screenshot" width="100%">
+<img src="assets/cover-qingtodo.svg" alt="QingToDo application screenshot" width="640">
 
 **QingToDo**  
 *Windows productivity application*
@@ -62,7 +64,7 @@ AI-assisted C#/WPF development; three window modes, one-click installer and [103
 </td>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Bruce666-ppp/Calmpa/main/calmpa/assets/prototype-hero.webp" alt="Calmpa working prototype photograph" width="100%">
+<img src="assets/cover-calmpa.svg" alt="Calmpa working prototype photograph" width="640">
 
 **Calmpa**  
 *Physical computing & industrial design*
@@ -76,7 +78,7 @@ Individual final-year project: a working Arduino desktop break reminder with eig
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Bruce666-ppp/Quadrotor-Motion-Planning/main/docs/flight-replay.png" alt="Quadrotor interactive flight replay screenshot" width="100%">
+<img src="assets/cover-quadrotor-motion-planning.svg" alt="Quadrotor interactive flight replay screenshot" width="640">
 
 **Quadrotor Motion Planning**  
 *Control and trajectory simulation*
@@ -88,7 +90,7 @@ MATLAB and Simulink exploration of motion planning, control and interactive 3D f
 </td>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Bruce666-ppp/Cargo-Commander/main/docs/screenshots/phase74-flight-comparison.jpg" alt="Cargo Commander flight comparison screenshot" width="100%">
+<img src="assets/cover-cargo-commander.svg" alt="Cargo Commander flight comparison screenshot" width="640">
 
 **Cargo Commander**  
 *Interactive learning simulation*
@@ -123,14 +125,14 @@ Additional experiments in AI interaction, simulation and software tools. These i
 
 | Project | Focus | Explore |
 | --- | --- | --- |
-| DecisionBoard | AI-assisted decision-making | [Code](https://github.com/Bruce666-ppp/DecisionBoard) |
+| DecisionBoard | AI-assisted decision-making | [Code](https://github.com/Bruce666-ppp/DecisionBoard) · [Play](https://bruce666-ppp.github.io/DecisionBoard/#/) |
 | PersonaLab | AI persona experimentation | [Code](https://github.com/Bruce666-ppp/PersonaLab) |
-| HK Explorer | Hong Kong activity discovery | [Code](https://github.com/Bruce666-ppp/HK-Explorer) |
-| NightShift | Scheduled development workflows | [Code](https://github.com/Bruce666-ppp/NightShift) |
+| HK Explorer | Hong Kong activity discovery | [Code](https://github.com/Bruce666-ppp/HK-Explorer) · [Play](https://bruce666-ppp.github.io/HK-Explorer/) |
+| NightShift | Scheduled development workflows — in progress | [Repository](https://github.com/Bruce666-ppp/NightShift) |
 | Digital-Self | Interactive self-assessment research prototype | [Code](https://github.com/Bruce666-ppp/Digital-Self) |
 | MetroLab | Hong Kong railway service and fare simulation | [Code](https://github.com/Bruce666-ppp/MetroLab) · [Play](https://bruce666-ppp.github.io/MetroLab/) |
-| Sign Madness | Interactive expressive drawing and signing | [Code](https://github.com/Bruce666-ppp/sign-madness) |
-| WarpGo | Interstellar route planning | [Code](https://github.com/Bruce666-ppp/WarpGo) |
+| Sign Madness | Interactive expressive drawing and signing | [Code](https://github.com/Bruce666-ppp/sign-madness) · [Play](https://bruce666-ppp.github.io/sign-madness/) |
+| WarpGo | Interstellar route planning | [Code](https://github.com/Bruce666-ppp/WarpGo) · [Play](https://bruce666-ppp.github.io/WarpGo/) |
 
 ## Connect
 
